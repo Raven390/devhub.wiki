@@ -139,12 +139,35 @@ ru.devhub.web
 ---
 
 ## Полезные материалы
-
+### Книги
 - Eric Evans — *Domain-Driven Design*
 - Vaughn Vernon — *Implementing Domain-Driven Design*
 - Gregor Hohpe — *Ports and Adapters*
 - Martin Fowler — *CQRS*, *Repository*, *Aggregate*
 - MapStruct Reference Guide
+
+###  Ресурсы Baeldung по архитектуре и DDD/CQRS
+
+- **DDD в Java**:
+  - [Domain-Driven Design в Java: основы](https://www.baeldung.com/java-domain-driven-design) — введение в основные принципы DDD, агрегаты, value-объекты и слойнную архитектуру.
+  - [Структурирование проектов по DDD и компоненты слоёв](https://www.baeldung.com/category/domain-driven-design/) — подборка статей Baeldung по DDD-подходу.
+
+- **CQRS и паттерны Command/Query**:
+  - [CQRS с Java: основы](https://www.baeldung.com/cqrs) — объяснение разделения команд и запросов, подход к организации слоёв.
+  - [Посмотреть серию статей по CQRS](https://www.baeldung.com/category/cqrs/) — дополнительные практические примеры и глубина.
+
+- **MapStruct и маппинг между слоями**:
+  - [Введение в MapStruct в контексте Spring](https://www.baeldung.com/mapstruct) — базовая настройка, примеры мапперов и интеграция.
+  - [MapStruct: кастомные методы и маппинг коллекций](https://www.baeldung.com/mapstruct-custom-map-methods) — как обрабатывать сложные случаи (value-objects, коллекции, default-методы).
+
+- **Чистая архитектура / Hexagonal**:
+  - [Clean Architecture на примере Java](https://www.baeldung.com/java-clean-architecture) — объяснение границ слоёв и dependency rule.
+  - [Ports And Adapters (Hexagonal Architecture)](https://www.baeldung.com/hexagonal-architecture) — как проектировать вход и выход из домена через порты/адаптеры.
+
+- **Spring Data и репозитории**:
+  - [Spring Data JPA: руководство](https://www.baeldung.com/the-persistence-layer-with-spring-data-and-jpa) — работа с репозиториями, настраиваемые запросы, `@Repository`.
+  - [Transient vs Persistent объекты в JPA](https://www.baeldung.com/jpa-transient-persistent-detached) — понятие состояний сущности и как Hibernate их обрабатывает.
+
 
 ---
 
